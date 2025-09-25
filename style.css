@@ -1,0 +1,203 @@
+body{
+    /* height:90vh;
+    width:90vw; */
+
+}
+.container{
+    width:1450px;
+    height:100px;
+    background:linear-gradient(to right,rgb(63, 106, 138) 5%,yellow 100%) ;
+    margin-top:-50px;
+    text-align: center;
+
+}
+h1{
+    font-size: 80px;
+    font-style: italic;
+}
+.class{
+    width:1450px;
+    height:50px;
+    display:flex;
+    justify-content: space-around;
+    font-size:20px;
+    
+}
+a{
+    background-color: rgb(147, 158, 164);
+    width:200px;
+    border-radius: 20px;
+    text-align: center;
+    color:white;
+}
+.img{
+    width:1450px;
+    height:1000px;
+    background-image: url("https://i.pinimg.com/736x/9f/6d/f3/9f6df35fcc25506a0a67d52234afa491.jpg");
+    background-size: contain;
+}
+.text{
+    width:1450px;
+    height:250px;
+    border:1px solid grey;
+    font-size: 70px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    display:flex;
+    justify-content: center;
+    
+}
+.class1{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+    
+}
+.img1{
+    width:400px;
+    height:600px;
+    background-image: url("https://i.pinimg.com/736x/38/71/f3/3871f3b74f8074225157c600b1da5723.jpg");
+    background-size: contain;
+}
+.img2{
+    width:400px;
+    height:600px;
+    background-image: url("https://i.pinimg.com/736x/38/d5/87/38d58714094998272face4147663ce52.jpg");
+    background-size: contain;
+}
+.img3{
+    width:400px;
+    height:600px;
+    background-image: url("https://i.pinimg.com/736x/f8/f0/44/f8f044c43c20912941804e9f1874e20b.jpg");
+    background-size: contain;
+}
+.img4{
+    width:400px;
+    height:600px;
+    background-image: url("https://i.pinimg.com/736x/e7/bf/02/e7bf0254a7cf5720c55deb99f3df3a69.jpg");
+    background-size: contain;
+    margin-top: 50px;
+}
+.img5{
+    width:400px;
+    height:600px;
+    background-image: url("https://i.pinimg.com/736x/68/1b/fc/681bfc63a693d53638f20895fbc73360.jpg");
+    background-size: contain;
+    margin-top: 50px;
+}
+.img6{
+    width:400px;
+    height:600px;
+    background-image: url("https://i.pinimg.com/736x/5d/aa/f0/5daaf01a566929d81371edcb5f26a0ac.jpg");
+    background-size: contain;
+    margin-top: 50px;
+}
+.scroll{
+    margin:10px auto;
+    display:flex;
+
+    gap:10px;
+    overflow-x:scroll;
+    scroll-snap-type: x mandatory;
+    
+}
+.card1{
+    width:400px;
+    height:600px;
+    border:1px solid black;
+    flex:0 0 20em;
+    background-image: url("https://i.pinimg.com/1200x/f6/c3/b7/f6c3b76f0e3caae5ebff01c112b93938.jpg");
+    background-size: contain;    
+}
+
+.review{
+    background-color: rgb(200, 200, 200);
+    width:1450px;
+    height:400px;
+    border-radius: 100px;
+    margin-top: 50px;
+    display: flex;
+    justify-content:space-around;
+}
+.review1{
+    background-color: rgb(251, 251, 251);
+    width:300px;
+    height:300px;
+    border-radius:5px;
+    margin-top: 50px;
+    text-align: center;
+}
+.review2{
+    background-color: rgb(255, 255, 255);
+    width:300px;
+    height:300px;
+    border-radius:5px;
+    margin-top: 50px;
+    text-align: center;
+}
+.review3{
+    background-color: rgb(255, 255, 255);
+    width:300px;
+    height:300px;
+    border-radius:5px;
+    margin-top: 50px;
+    text-align: center;
+}
+.review h2{
+    font-size: 50px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.review p{
+    font-size: 30px;
+
+}
+#option{
+    background-color: rgb(111, 119, 119);
+    color:white;
+    border-radius: 10px;
+}
+
+.submit{
+    width:300px;
+    height:100px;
+    background-color: grey;
+    border-radius: 20px;
+    margin-left: 600px;
+    margin-top: 50px;
+    
+}
+.class5{
+    width:1450px;
+    height:100px;
+    background: linear-gradient(to right,rgb(94, 116, 150) 0%,rgb(151, 151, 70) 100%);
+    font-size: 50px;
+    text-align: center;
+    margin-top: 5px;
+    font-style: italic;
+}
+.img1:hover{
+    width:430px;
+    height:630px;
+   
+}
+.img2:hover{
+    width:430px;
+    height:630px;
+}
+.img3:hover{
+    width:430px;
+    height:630px;
+}
+.img4:hover{
+    width:430px;
+    height:630px;
+}
+.img5:hover{
+    width:430px;
+    height:630px;
+}
+.img6:hover{
+    width:430px;
+    height:630px;
+}
